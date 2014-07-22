@@ -72,13 +72,17 @@ Ensure that everything is working correctly by logging out and logging in again.
 
 Installing a Jenkins Plugin is extremely easy. All you have to do is proceed to `Manage Jenkins`, go to `Manage Plugins`, select the `Available` tab and then check the desired plugin.
 
-To build your own Code Climate, three plugins are needed:
+To build your own Code Climate, only three plugins are needed:
 
   * [GitHub][8], which triggers jobs when you push to a GitHub repository.
 
   * [Git][9], which allows the cloning of your Git repositories.
 
   * [HTML Publisher][10], which persists RubyCritic's reports and creates a web interface to access them.
+
+However, you can install many other plugins that will improve your Build server, like:
+
+  * [Jenkins ci skip][11], which skips a build when `[ci skip]` is added to a commit's message.
 
 ## Creating Your First Job
 
@@ -143,3 +147,4 @@ And you're finally done! After every push to GitHub your Build Server should run
 [8]: https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Plugin
 [9]: https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin
 [10]: https://wiki.jenkins-ci.org/display/JENKINS/HTML+Publisher+Plugin
+[11]: https://github.com/banyan/jenkins-ci-skip-plugin
