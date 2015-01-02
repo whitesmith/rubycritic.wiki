@@ -64,7 +64,7 @@ By default Jenkins is not secure which means anyone is able to run commands on t
 
 From the main page, head to `Manage Jenkins` and then to `Configure Global Security` where the option `Enable security` should be checked. Still on the same page, select `Jenkins' own user database` under `Security Realm` and leave `Allow users to sign up` enabled for now.
 
-After configuring these options, a new `sign up` link should appear in the top right corner of every page. After signing up and returning to the `Configure Global Security` page where you were before, it's time to set up some restrictions. The easiest way to so is to select the option `Logged-in users can do anything` instead of the usual `Anyone can do anything` under `Authorization` and then deselect the option `Allow users to sign up`.
+After configuring these options, a new `sign up` link should appear in the top right corner of every page. After signing up and returning to the `Configure Global Security` page where you were before, it's time to set up some restrictions. The easiest way to do so is to select the option `Logged-in users can do anything` instead of the usual `Anyone can do anything` under `Authorization` and then deselect the option `Allow users to sign up`.
 
 Ensure that everything is working correctly by logging out and logging in again. If you have any problems after these steps and can no longer access Jenkins, you can [reset its security settings][7] and try again.
 
@@ -72,11 +72,11 @@ Ensure that everything is working correctly by logging out and logging in again.
 
 Installing a Jenkins Plugin is extremely easy. All you have to do is proceed to `Manage Jenkins`, go to `Manage Plugins`, select the `Available` tab and then check the desired plugin.
 
-To build your own Code Climate, only three plugins are needed:
+To build your own Code Climate, three plugins are needed:
 
   * [GitHub][8], which triggers jobs when you push to a GitHub repository.
 
-  * [Git][9], which allows the cloning of your Git repositories.
+  * [Git][9], which allows cloning Git repositories.
 
   * [HTML Publisher][10], which persists RubyCritic's reports and creates a web interface to access them.
 
@@ -135,7 +135,7 @@ The last step is to set up GitHub integration so that a push triggers a new job 
 
 This URL is the same as the one you use to access the Jenkins UI followed by `/github-webhook/`. On AWS, for example, your URL could look something like `http://ec2-12-34-567-890.amazonaws.com:8080/github-webhook/`.
 
-And you're finally done! After every push to GitHub your Build Server should run RubyCritic and present its results, just like Code Climate!
+And you're finally done! After every push to GitHub your Build Server should run RubyCritic and present its results, very much like Code Climate!
 
 [1]: https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins
 [2]: https://www.ruby-lang.org/en/installation/
