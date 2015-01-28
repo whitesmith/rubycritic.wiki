@@ -2,7 +2,7 @@ These are more nice-to-haves than promises. We can always dream. But this is wha
 
 - [ ] Explain every single code smell. This includes the "Churn vs Complexity" scatter plot and other graphs that may be implemented.
 
-- [ ] Provide suggestions to fix every code smell. Figure how how to present them in the UI.
+- [ ] Provide suggestions to fix every code smell. Figure out how to present them in the UI.
 
 - [ ] Implement a quiet option. As of right now, any Ruby code that is unparsable will be reported three times (one time by Flog, another by Flay and another by Reek). Only Flog implements a quiet option, which means we have to implement that quiet option on Flay and on Reek before we can add it to RubyCritic. Or we could just do `$stderr = StringIO.new`... I wonder if that's really really smart or really really stupid.
 
