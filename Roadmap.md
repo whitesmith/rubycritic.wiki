@@ -4,8 +4,6 @@ These are more nice-to-haves than promises. We can always dream. But this is wha
 
 - [ ] Provide suggestions to fix every code smell. Figure out how to present them in the UI.
 
-- [ ] Implement a quiet option. As of right now, any Ruby code that is unparsable will be reported three times (one time by Flog, another by Flay and another by Reek). Only Flog implements a quiet option, which means we have to implement that quiet option on Flay and on Reek before we can add it to RubyCritic. Or we could just do `$stderr = StringIO.new`... I wonder if that's really really smart or really really stupid.
-
 - [ ] Improve how modules are graded. Each module is awarded a score, depending on:
 
   * Its complexity, based off of this [post by Jake Scruggs](http://jakescruggs.blogspot.pt/2008/08/whats-good-flog-score.html), creator of the MetricFu gem. For every 25 points of complexity (as calculated by Flog), the score increases by 1.
@@ -16,7 +14,20 @@ These are more nice-to-haves than promises. We can always dream. But this is wha
 
 - [ ] Implement a project rating, ala Code Climate.
 
-- [ ] Allow ignoring/excluding files using a dotfile like .rubycritic.yml. #11
+- [ ] Explain ratings. What's the difference between an A and a B? Bryan Helmkamp, the creator of Code Climate, wrote [a great essay on the subject](https://gist.github.com/brynary/21369b5892525e1bd102). #63
+
+- [ ] Explore alternative ratings. GPA and A-F grades are quite US centric. #50
+
+- [ ] Make the gem configurable using a dotfile like .rubycritic.yml. #30
+      Here are some possible settings:
+
+  - [ ] Quiet mode. As of right now, any Ruby code that is unparsable will be reported three times (one time by Flog, another by Flay and another by Reek). Only Flog implements a quiet option, which means we have to implement that quiet option on Flay and on Reek before we can add it to RubyCritic. Or we could just do `$stderr = StringIO.new`... I wonder if that's really really smart or really really stupid.
+
+  - [ ] Verbose mode. #61
+
+  - [ ] Ignoring/excluding files. #11
+
+  - [ ] Allow configuring date range of Churn calculation. #37 Right now, they are limited to the last year. #39
 
 - [ ] Highlight blocks of duplicated code instead of just the start of the block. This will probably require rewriting Flay with [parser](https://github.com/whitequark/parser) instead of ruby_parser.
 
