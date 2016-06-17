@@ -42,6 +42,7 @@ Both **churn** and **complexity** are presented as a chart:
 
 Each file is represented by a dot. **The closer they are to the bottom-left corner, the better.**
 But keep in mind that you cannot reduce churn (well... not unless you re-write your repo's history :neckbeard:), so try to keep the dots as close to the bottom as possible.
+Chad made a nice [summary if you want to know more](8) about the meaning behind each quadrant.
 
 
 ## Rating
@@ -64,3 +65,4 @@ The **complexity** of a file also (slightly) affects its final cost.
 [5]: https://github.com/whitesmith/rubycritic/blob/master/lib/rubycritic/core/rating.rb
 [6]: https://github.com/whitesmith/rubycritic/blob/master/lib/rubycritic/core/analysed_modules_collection.rb
 [7]: http://www.railsinside.com/tutorials/487-how-to-score-your-rails-apps-complexity-before-refactoring.html
+[8]: https://github.com/chad/turbulence#hopefully-meaningful-metrics
