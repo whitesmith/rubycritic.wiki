@@ -36,7 +36,7 @@ Complexity is the output of [Flog][4]. You can [read more about how it works](7)
 >
 > All code has assignments, branches, and calls. Flog's job is to check that they aren't used excessively or abused.
 
-This is presented as a chart:
+Both **churn** and **complexity** are presented as a chart:
 
 ![RubyCritic overview screenshot](http://i.imgur.com/oiE5O3X.png)
 
