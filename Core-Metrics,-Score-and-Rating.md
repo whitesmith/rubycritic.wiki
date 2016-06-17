@@ -6,7 +6,7 @@ The most important ones are **churn**, **complexity**, **cost** and **rating**.
 The output of RubyCritic will give you four values to help you judge your code's _odorousness_:
 
 - [**Score**](#score): A generic number representing overall quality of the analysed code
-- [**Churn**](#chrun-and-complexity): Number of times a file was changed
+- [**Churn**](#churn-and-complexity): Number of times a file was changed
 - [**Complexity**](#chrun-and-complexity): Amount of _pain_ in your code
 - [**Rating**](#rating): The grade assigned to a file
 
