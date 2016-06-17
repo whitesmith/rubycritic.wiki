@@ -1,5 +1,3 @@
-# Rating and Score 
-
 When RubyCritic runs, each analysed class or module gets assigned a **rating** - a letter from A to F, A being the best.
 This serves as a baseline to tell you how *smelly* the code is.
 Generally A's & B's are good enough, C's serve as a warning and D's & F's are the ones you should be fixing.
