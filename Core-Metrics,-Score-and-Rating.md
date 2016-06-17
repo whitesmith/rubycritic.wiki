@@ -44,9 +44,9 @@ Each file is represented by a dot. **The closer they are to the bottom-left corn
 But keep in mind that you cannot reduce churn (well... not unless you re-write your repo's history :neckbeard:), so try to keep the dots as close to the bottom as possible.
 
 
-## How are ratings calculated?
+## Rating
 
-A letter from `A` to `F`, `A` being the best. This serves as a baseline to tell you how *smelly* a file is.
+This is a letter from `A` to `F`, `A` being the best. This serves as a baseline to tell you how *smelly* a file is.
 Generally `A`'s & `B`'s are good enough, `C`'s serve as a warning and `D`'s & `F`'s are the ones you should be fixing.
 
 **Rating** is simply [a conversion][5] from the calculated **cost** to a letter.
