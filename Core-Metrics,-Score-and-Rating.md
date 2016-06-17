@@ -7,7 +7,7 @@ The output of RubyCritic will give you four values to help you judge your code's
 
 - [**Score**](#score): A generic number representing overall quality of the analysed code
 - [**Churn**](#churn-and-complexity): Number of times a file was changed
-- [**Complexity**](#chrun-and-complexity): Amount of _pain_ in your code
+- [**Complexity**](#churn-and-complexity): Amount of _pain_ in your code
 - [**Rating**](#rating): The grade assigned to a file
 
 RubyCritic's **rating** system was inspired by Code Climate's, you can [read more about how that works here][1].
