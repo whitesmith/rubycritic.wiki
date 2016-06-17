@@ -52,6 +52,8 @@ Generally `A`'s & `B`'s are good enough, `C`'s serve as a warning and `D`'s & `F
 
 **Rating** is simply [a conversion][5] from the calculated **cost** to a letter.
 
+![RubyCritic code index screenshot](http://i.imgur.com/a0GCn48.png)
+
 ### Cost
 
 The definition of this **cost** varies from tool to tool, but it's always a non-negative number, with high values indicating worse smells.
