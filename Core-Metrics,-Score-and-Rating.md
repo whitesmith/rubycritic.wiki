@@ -15,7 +15,7 @@ Note that the global **score** is fairly different from Code Climate's GPA, alth
 
 ## Score
 
-Is a value that ranges from 0 to 100 is calculated, where higher values are better (less code smells detected) and is intended to provide a quick insight about the overall code quality.
+Is a value that ranges from 0 to 100, where higher values are better (less code smells detected) and is intended to provide a quick insight about the overall code quality.
 
 This is basically an average of the calculated [cost](#cost) of each file.
 There is a [threshold][6] to avoid very bad modules from having excessive impact.
