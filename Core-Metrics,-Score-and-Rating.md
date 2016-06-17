@@ -24,7 +24,7 @@ There is a [threshold][6] to avoid very bad modules from having excessive impact
 
 Churn is very simple to calculate - it is the number of times the file was committed.
 
-Complexity is the output of [Flog][4]. You can [read more about how it works](7), but here's a quick summary:
+Complexity is the output of [Flog][4]. You can [read more about how it works][7], but here's a quick summary:
 
 > It works based on counting your code's ABCs:
 >
@@ -42,7 +42,7 @@ Both **churn** and **complexity** are presented as a chart:
 
 Each file is represented by a dot. **The closer they are to the bottom-left corner, the better.**
 But keep in mind that you cannot reduce churn (well... not unless you re-write your repo's history :neckbeard:), so try to keep the dots as close to the bottom as possible.
-Chad made a nice [summary if you want to know more](8) about the meaning behind each quadrant.
+Chad made a nice [summary if you want to know more][8] about the meaning behind each quadrant.
 
 
 ## Rating
