@@ -22,7 +22,7 @@ There is a [threshold][6] to avoid very bad modules from having excessive impact
 
 ## Churn and complexity
 
-Churn is very simple to calculate - it is the number of times the files was committed.
+Churn is very simple to calculate - it is the number of times the file was committed.
 
 Complexity is the output of [Flog][4]. You can [read more about how it works](7), but here's a quick summary:
 
