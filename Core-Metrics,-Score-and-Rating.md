@@ -41,6 +41,7 @@ Both **churn** and **complexity** are presented as a chart:
 ![RubyCritic overview screenshot](http://i.imgur.com/oiE5O3X.png)
 
 Each file is represented by a dot. **The closer they are to the bottom-left corner, the better.**
+But keep in mind that you cannot reduce churn (well... not unless you re-write your repo's history :neckbeard:), so try to keep the dots as close to the bottom as possible.
 
 
 ## How are ratings calculated?
